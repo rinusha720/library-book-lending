@@ -1,0 +1,122 @@
+[
+  {
+    "id": "bk-101",
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "isbn": "978-0132350884",
+    "genre": "Software Engineering",
+    "publicationYear": 2008,
+    "copiesTotal": 4,
+    "copiesAvailable": 3,
+    "status": "Available",
+    "summary": "A handbook of agile software craftsmanship covering naming, functions, testing, and refactoring."
+  },
+  {
+    "id": "bk-102",
+    "title": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "isbn": "978-1449373320",
+    "genre": "Distributed Systems",
+    "publicationYear": 2017,
+    "copiesTotal": 3,
+    "copiesAvailable": 1,
+    "status": "Available",
+    "summary": "Deep coverage of reliability, scalability, replication, partitioning, and stream processing."
+  },
+  {
+    "id": "bk-103",
+    "title": "TypeScript Deep Dive",
+    "author": "Basarat Ali Syed",
+    "isbn": "978-1984419112",
+    "genre": "Web Development",
+    "publicationYear": 2020,
+    "copiesTotal": 5,
+    "copiesAvailable": 5,
+    "status": "Available",
+    "summary": "Practical guide to TypeScript type inference, generics, declaration files, and compiler options."
+  },
+  {
+    "id": "bk-104",
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt & David Thomas",
+    "isbn": "978-0135957059",
+    "genre": "Software Engineering",
+    "publicationYear": 2019,
+    "copiesTotal": 3,
+    "copiesAvailable": 0,
+    "status": "Checked Out",
+    "summary": "Timeless practices for maintainable code, automation, debugging, and career growth."
+  },
+  {
+    "id": "bk-105",
+    "title": "Don't Make Me Think",
+    "author": "Steve Krug",
+    "isbn": "978-0321965516",
+    "genre": "UX & Accessibility",
+    "publicationYear": 2014,
+    "copiesTotal": 4,
+    "copiesAvailable": 2,
+    "status": "Available",
+    "summary": "Common-sense approach to web usability, navigation clarity, and accessible interfaces."
+  },
+  {
+    "id": "bk-106",
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen",
+    "isbn": "978-0262046305",
+    "genre": "Computer Science",
+    "publicationYear": 2022,
+    "copiesTotal": 2,
+    "copiesAvailable": 1,
+    "status": "Available",
+    "summary": "Comprehensive reference on sorting, graph algorithms, dynamic programming, and complexity."
+  },
+  {
+    "id": "bk-107",
+    "title": "Refactoring",
+    "author": "Martin Fowler",
+    "isbn": "978-0134757599",
+    "genre": "Software Engineering",
+    "publicationYear": 2018,
+    "copiesTotal": 3,
+    "copiesAvailable": 0,
+    "status": "Reserved",
+    "summary": "Catalog of safe code transformations for improving structure without altering behavior."
+  },
+  {
+    "id": "bk-108",
+    "title": "Eloquent JavaScript",
+    "author": "Marijn Haverbeke",
+    "isbn": "978-1718503106",
+    "genre": "Web Development",
+    "publicationYear": 2024,
+    "copiesTotal": 4,
+    "copiesAvailable": 4,
+    "status": "Available",
+    "summary": "Modern introduction to JavaScript language mechanics, asynchronous programming, and DOM APIs."
+  },
+  {
+    "id": "bk-109",
+    "title": "Computer Networking: A Top-Down Approach",
+    "author": "James F. Kurose",
+    "isbn": "978-0136681557",
+    "genre": "Networking",
+    "publicationYear": 2021,
+    "copiesTotal": 3,
+    "copiesAvailable": 2,
+    "status": "Available",
+    "summary": "Explains HTTP, DNS, TCP/IP, routing protocols, and network security from application to link layer."
+  },
+  {
+    "id": "bk-110",
+    "title": "Web Security for Developers",
+    "author": "Malcolm Marlimited",
+    "isbn": "978-1718500242",
+    "genre": "Security",
+    "publicationYear": 2020,
+    "copiesTotal": 2,
+    "copiesAvailable": 1,
+    "status": "Available",
+    "summary": "Practical defense against XSS, CSRF, authentication flaws, and unsafe browser storage."
+  }
+]
